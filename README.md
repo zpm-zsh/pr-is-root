@@ -8,8 +8,6 @@ Plugin will create a global variable that can be displayed in prompts.
 PROMPT='$pr_is_root ...REST OF PROMPT'
 ```
 
-This plugin made to be fast. It runs in background and update information only if need.
-
 ## Installation
 
 ### This plugin depends on [zsh-colors](https://github.com/zpm-zsh/colors)
@@ -22,15 +20,15 @@ If you use zpm you don’t need to do anything
 * Clone this repository into `~/.oh-my-zsh/custom/plugins`
 ```sh
 cd ~/.oh-my-zsh/custom/plugins
-git clone https://github.com/zpm-zsh/pr-node
+git clone https://github.com/zpm-zsh/pr-is-root
 ```
-* After that, add `pr-node` to your oh-my-zsh plugins array.
+* After that, add `pr-is-root` to your oh-my-zsh plugins array.
 
 ### If you use [Zgen](https://github.com/tarjoilija/zgen)
 
-1. Add `zgen load zpm-zsh/pr-node` to your `.zshrc` with your other plugin
+1. Add `zgen load zpm-zsh/pr-is-root` to your `.zshrc` with your other plugin
 2. run `zgen save`
 
 ### If you use my [ZPM](https://github.com/zpm-zsh/zpm)
 
-* Add `zpm load zpm-zsh/pr-node` into your `.zshrc`
+* Add `zpm load zpm-zsh/pr-is-root` into your `.zshrc`
