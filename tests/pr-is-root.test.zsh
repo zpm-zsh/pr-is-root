@@ -11,6 +11,11 @@ if (( EUID == 0 )); then
   PR_IS_ROOT_TEXT='ROOT!'
   run_hooks
   assert_eq ' ROOT!' "$(plain "$pr_is_root")" 'text follows PR_IS_ROOT_TEXT set after load'
+
+  PR_IS_ROOT_TEXT='%'
+  run_hooks
+  assert_match '%' "$(plain "$pr_is_root")" 'a literal % in the text is shown'
+  assert_eq 0 "$(plain "$pr_is_root" | grep -c '%{')" 'a literal % does not open a prompt escape'
 else
   run_hooks
   assert_eq '' "$pr_is_root" 'empty for a non-root user'

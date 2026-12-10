@@ -13,7 +13,7 @@ typeset -g pr_is_root=''
 
 function _pr_is_root() {
   if [[ "$EUID" == 0 ]]; then
-    pr_is_root=" %{${c[red]}${c[bold]}${c[dim]}%}$PR_IS_ROOT_TEXT%{${c[reset]}%}"
+    pr_is_root=" %{${c[red]}${c[bold]}${c[dim]}%}${PR_IS_ROOT_TEXT//\%/%%}%{${c[reset]}%}"
   else
     pr_is_root=''
   fi
