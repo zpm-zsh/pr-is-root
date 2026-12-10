@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-is-root",
+  "name": "Is root",
+  "description": "Marks a shell running as root.",
+  "target": "segment",
+  "variable": "pr_is_root",
+  "async": false,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ]
+  },
+  "settings": {
+    "PR_IS_ROOT_TEXT": {
+      "type": "string",
+      "default": "root",
+      "description": "Text shown when the shell runs as root."
+    }
+  },
+  "variants": [
+    {
+      "id": "root",
+      "description": "Shell runs as root.",
+      "sample": [
+        {
+          "text": "{PR_IS_ROOT_TEXT}",
+          "style": [
+            "red",
+            "bold",
+            "dim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden",
+      "description": "Regular user: nothing is shown.",
+      "sample": []
+    }
+  ]
+}

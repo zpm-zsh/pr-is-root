@@ -8,6 +8,14 @@ Plugin will create a global variable that can be displayed in prompts.
 PROMPT='$pr_is_root ...REST OF PROMPT'
 ```
 
+## Settings
+
+Set these before the prompt is drawn; they are read on every prompt.
+
+| Variable | Default | Description |
+|---|---|---|
+| `PR_IS_ROOT_TEXT` | `root` | Text shown when the shell runs as root |
+
 ## Installation
 
 ### This plugin depends on [zsh-colors](https://github.com/zpm-zsh/colors)
