@@ -4,6 +4,7 @@
   "name": "Is root",
   "description": "Marks a shell running as root.",
   "target": "segment",
+  "side": "left",
   "variable": "pr_is_root",
   "async": false,
   "requires": {
