@@ -20,13 +20,11 @@
   },
   "variants": [
     {
-      "id": "hidden",
-      "description": "Regular user: nothing is shown.",
-      "sample": []
-    },
-    {
       "id": "root",
       "description": "Shell runs as root.",
+      "when": {
+        "root": true
+      },
       "sample": [
         {
           "text": "{PR_IS_ROOT_TEXT}",
@@ -37,6 +35,11 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hidden",
+      "description": "Regular user: nothing is shown.",
+      "sample": []
     }
   ]
 }
